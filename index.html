@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Advice generator app</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap');
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+min-height:100vh;
+background:hsl(218,23%,16%);
+display:flex;
+justify-content:center;
+flex-direction: column;
+gap: 2.5rem;
+align-items:center;
+font-family:'Manrope',sans-serif;
+padding:20px;
+}
+.card{
+background:hsl(217,19%,24%);
+width:540px;
+padding:48px 48px 72px;
+border-radius:15px;
+text-align:center;
+position:relative;
+}
+
+.advice-number{
+color:hsl(150,100%,66%);
+font-size:13px;
+letter-spacing:4px;
+margin-bottom:25px;
+}
+
+.advice-text{
+color:hsl(193,38%,86%);
+font-size:28px;
+line-height:1.45;
+}
+
+.divider{
+margin-top:40px;
+width:100%;
+}
+.divider img{
+width:100%;
+}
+button{
+position:absolute;
+bottom:-32px;
+left:50%;
+transform:translateX(-50%);
+width:64px;
+height:64px;
+border:none;
+border-radius:50%;
+background:hsl(150,100%,66%);
+display:flex;
+justify-content:center;
+align-items:center;
+cursor:pointer;
+transition:.3s;
+}
+button:hover{
+box-shadow:
+0 0 35px hsl(150,100%,66%);
+}
+button img{
+width:24px;
+height:24px;
+}
+
+
+.hint-card {
+ font- size:medium;
+  position: fixed;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: hsl(217, 19%, 24%);
+  border: 1px solid hsl(150, 100%, 66%);
+  border-radius: 12px;
+  text-align: center;
+  z-index: 1000;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  animation: fadeInOut 7s ease-in-out;
+  pointer-events: none;
+}
+
+.hint-card p {
+  color: hsl(193, 38%, 86%);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media(max-width:600px){
+.card{
+width:335px;
+padding:40px 20px 65px;
+}
+.advice-text{
+font-size:24px;
+}
+.divider img{
+content:url("pattern-divider-mobile.svg");
+}
+.hint-card {
+  padding: 20px 24px;
+  width: 90%;
+  max-width: 300px;
+}
+.hint-card p {
+  font-size: 14px;
+}
+}
+.attribution{
+  margin-top: 10px;
+  font-size: medium;
+  text-align: center;
+  color: gray;
+}
+.attribution a{
+  color: white;
+}
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <h1 class="advice-number">
+      ADVICE # <span id="id">117</span>
+    </h1>
+    <p class="advice-text" id="advice">
+      "It is easy to sit up and take notice,what's difficult is getting up and taking action"
+    </p>
+    <div class="divider">
+      <img src="pattern-divider-desktop.svg" alt="">
+    </div>
+    <button id="btn">
+      <img src="icon-dice.svg" alt="dice">
+    </button>
+  </main>
+
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.<br> 
+    Coded by <a href="github.com/Darkhunter-bot">Emmanuel</a>.
+  </footer>
+<script src="script.js"></script>
+  
+</body>
+</html>
